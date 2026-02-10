@@ -21,7 +21,7 @@
     X("", "db-xkb", 0, 1)      \
     X("", "db-volume", 0, 4)    \
     X("", "db-memory", 10, 3) \
-    X("", "db-wifi", 20, 6)  \
-    X("", "db-date", 30, 7)     \
+    X("", "db-wifi", 10, 6)  \
+    X("", "db-date", 15, 7)     \
 
 #endif  // CONFIG_H
